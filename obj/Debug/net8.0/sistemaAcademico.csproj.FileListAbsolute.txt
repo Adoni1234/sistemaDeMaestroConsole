@@ -1,0 +1,14 @@
+/Volumes/ADONI_DRIVE/sistemaAcademico/bin/Debug/net8.0/sistemaAcademico
+/Volumes/ADONI_DRIVE/sistemaAcademico/bin/Debug/net8.0/sistemaAcademico.deps.json
+/Volumes/ADONI_DRIVE/sistemaAcademico/bin/Debug/net8.0/sistemaAcademico.runtimeconfig.json
+/Volumes/ADONI_DRIVE/sistemaAcademico/bin/Debug/net8.0/sistemaAcademico.dll
+/Volumes/ADONI_DRIVE/sistemaAcademico/bin/Debug/net8.0/sistemaAcademico.pdb
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/sistemaAcademico.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/sistemaAcademico.AssemblyInfoInputs.cache
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/sistemaAcademico.AssemblyInfo.cs
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/sistemaAcademico.csproj.CoreCompileInputs.cache
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/sistemaAcademico.dll
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/refint/sistemaAcademico.dll
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/sistemaAcademico.pdb
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/sistemaAcademico.genruntimeconfig.cache
+/Volumes/ADONI_DRIVE/sistemaAcademico/obj/Debug/net8.0/ref/sistemaAcademico.dll
